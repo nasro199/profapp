@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+
+  <url>
+    <loc>https://nasro199.github.io/profapp/</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://nasro199.github.io/profapp/icon.png</image:loc>
+      <image:title>شعار تطبيق ProfApp</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://nasro199.github.io/profapp/screen-home.jpg</image:loc>
+      <image:title>الواجهة الرئيسية في تطبيق ProfApp</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://nasro199.github.io/profapp/screen-raqmana.jpg</image:loc>
+      <image:title>صب النقاط الذكي في تطبيق ProfApp</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://nasro199.github.io/profapp/screen-tarsim.jpg</image:loc>
+      <image:title>تحضير امتحان الترسيم في تطبيق ProfApp</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://nasro199.github.io/profapp/screen-social.jpg</image:loc>
+      <image:title>مجتمع الأساتذة في تطبيق ProfApp</image:title>
+    </image:image>
+  </url>
+
+  <url>
+    <loc>https://nasro199.github.io/profapp/privacy.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+
+</urlset>

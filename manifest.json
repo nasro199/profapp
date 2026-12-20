@@ -1,0 +1,19 @@
+{
+  "name": "ProfApp - المنصة التربوية الجزائرية الذكية",
+  "short_name": "ProfApp",
+  "description": "المنصة الجزائرية الأولى التي تجمع الأساتذة، المديرين، وتلاميذ BEM و BAC في بيئة رقمية ذكية.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f4f8fd",
+  "theme_color": "#0072ff",
+  "lang": "ar",
+  "dir": "rtl",
+  "icons": [
+    {
+      "src": "icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
